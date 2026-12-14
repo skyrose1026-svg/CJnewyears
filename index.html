@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Celebrate New Year's Eve at the Cave Junction Downtown Block Party on December 31, 2026."
+    >
+    <meta name="theme-color" content="#f2f0e8">
+    <title>Cave Junction New Year's Eve Block Party</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Graduate&family=Rye&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/event-data.js" defer></script>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__poster">
+          <img
+            class="hero__background"
+            src="assets/images/downtown-cave-junction.png"
+            alt=""
+            fetchpriority="high"
+          >
+          <div class="hero__fireworks" aria-hidden="true">
+            <img class="firework-cutout firework-cutout--left" src="assets/images/fireworks-left.png" alt="">
+            <img class="firework-cutout firework-cutout--center" src="assets/images/fireworks-center.png" alt="">
+            <img class="firework-cutout firework-cutout--low" src="assets/images/fireworks-low.png" alt="">
+            <img class="firework-cutout firework-cutout--right" src="assets/images/fireworks-right.png" alt="">
+          </div>
+          <div class="hero__identity">
+            <p class="hero__kicker">
+              Cave Junction, Oregon <span aria-hidden="true">/</span> December 31, 2026
+            </p>
+            <h1 class="hero__title" id="hero-title">
+              <span class="hero__title-primary">Cave Junction</span>
+              <span class="hero__title-decorative">New Year's Eve</span>
+              <span class="hero__title-secondary">Downtown Block Party</span>
+            </h1>
+            <p class="hero__welcome">One community. One night. Welcome 2027.</p>
+            <a class="hero__details-link" href="#event-details">
+              Event details <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="hero__event">
+            <p class="hero__event-label">All-ages community celebration</p>
+            <div
+              class="countdown"
+              data-countdown
+              role="timer"
+              aria-label="Countdown to midnight Pacific Time"
+            >
+              <h2 class="countdown__heading">Countdown to 2027</h2>
+              <p class="countdown__timezone">Midnight · Pacific Time</p>
+              <div class="countdown__units">
+                <div class="countdown__unit">
+                  <span class="countdown__value" data-countdown-days>0</span>
+                  <span class="countdown__label">Days</span>
+                </div>
+                <div class="countdown__unit">
+                  <span class="countdown__value" data-countdown-hours>00</span>
+                  <span class="countdown__label">Hours</span>
+                </div>
+                <div class="countdown__unit">
+                  <span class="countdown__value" data-countdown-minutes>00</span>
+                  <span class="countdown__label">Minutes</span>
+                </div>
+                <div class="countdown__unit">
+                  <span class="countdown__value" data-countdown-seconds>00</span>
+                  <span class="countdown__label">Seconds</span>
+                </div>
+              </div>
+              <p class="countdown__message" data-countdown-message>Until midnight on New Year's Eve</p>
+            </div>
+          </div>
+
+          <div class="hero__details">
+            <p class="hero__detail">
+              <span class="hero__detail-label">Date</span>
+              <time datetime="2026-12-31">December 31, 2026</time>
+            </p>
+            <p class="hero__detail">
+              <span class="hero__detail-label">Event begins</span>
+              <span>5:00 PM</span>
+            </p>
+            <p class="hero__detail">
+              <span class="hero__detail-label">Celebrating</span>
+              <span>2027</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="overview"
+        id="event-details"
+        aria-labelledby="overview-title"
+      >
+        <div class="overview__inner">
+          <p class="overview__eyebrow">Friends · Neighbors · Family</p>
+          <h2 class="overview__title" id="overview-title">Celebrate Together</h2>
+          <p class="overview__copy">
+            Come celebrate this New Year's Eve in downtown Cave Junction. Across
+            two downtown locations, gather with friends, neighbors, and family
+            for local music and a community celebration welcoming 2027.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="locations-schedule"
+        id="locations-schedule"
+        aria-labelledby="locations-schedule-title"
+      >
+        <div class="locations-schedule__inner">
+          <header class="locations-schedule__header">
+            <p class="locations-schedule__eyebrow">Plan Your Evening</p>
+            <h2 class="locations-schedule__title" id="locations-schedule-title">
+              Locations &amp; Schedule
+            </h2>
+          </header>
+
+          <aside
+            class="wristband-info"
+            data-wristband-info
+            aria-labelledby="wristband-info-title"
+          ></aside>
+
+          <section class="timeline" aria-labelledby="timeline-title">
+            <h3 class="timeline__title" id="timeline-title">Evening Timeline</h3>
+            <ol class="timeline__list" data-event-timeline></ol>
+            <p class="timeline__note" data-schedule-note></p>
+          </section>
+        </div>
+      </section>
+
+      <section
+        class="food-vendors"
+        id="food-vendors"
+        aria-labelledby="food-vendors-title"
+      >
+        <div class="food-vendors__inner">
+          <header class="food-vendors__header">
+            <p class="food-vendors__eyebrow">A Taste of the Community</p>
+            <h2 class="food-vendors__title" id="food-vendors-title">
+              Food &amp; Local Vendors
+            </h2>
+          </header>
+          <div class="food-vendors__grid" data-food-vendors></div>
+        </div>
+      </section>
+
+      <section
+        class="sponsors"
+        id="sponsors"
+        aria-labelledby="sponsors-title"
+      >
+        <div class="sponsors__inner">
+          <header class="sponsors__header">
+            <p class="sponsors__eyebrow">Community Support</p>
+            <h2 class="sponsors__title" id="sponsors-title">
+              Thank You to Our Sponsors
+            </h2>
+            <p class="sponsors__message" data-sponsor-message></p>
+          </header>
+          <div class="sponsors__grid" data-sponsor-acknowledgments></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
